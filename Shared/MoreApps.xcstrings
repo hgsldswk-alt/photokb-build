@@ -1,0 +1,42 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "Get": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Get" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "入手" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "获取" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "取得" } }
+      }
+    },
+    "More Useful Tools": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "More Useful Tools" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "ほかの便利なツール" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "更多好用工具" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "更多好用工具" } }
+      }
+    },
+    "Show Less": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Show Less" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "閉じる" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "收起" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "收合" } }
+      }
+    },
+    "View All": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "View All" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "すべて見る" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "查看全部" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "查看全部" } }
+      }
+    }
+  },
+  "version": "1.0"
+}
